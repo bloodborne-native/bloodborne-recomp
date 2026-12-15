@@ -175,5 +175,5 @@ executable reader; `tools/recomp/import_names.inc` comes from shadPS4's symbol l
 [Zydis](https://github.com/zyantific/zydis) (MIT) decodes x86. The approach follows the static
 recompilers of other games (N64Recomp, XenonRecomp / *Unleashed Recompiled*).
 
-Licensed under the [GNU GPL v2 or later](LICENSE). Not affiliated with Sony Interactive
+Licensed under the [GNU GPL v3 or later](LICENSE) (since 2026-12-15; GPL-2.0-or-later before). Not affiliated with Sony Interactive
 Entertainment or FromSoftware; *Bloodborne* is a trademark of Sony Interactive Entertainment.
